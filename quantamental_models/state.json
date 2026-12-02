@@ -127,68 +127,73 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "horizons": {
     "T1": {
       "trained_at": "2026-12-01T09:57:22.743107",
       "n_samples": 12758,
       "cv_mae": 2.1949,
-      "recent_mae": 2.1949,
+      "recent_mae": 2.6834,
       "best_iter": 189,
-      "total_trees": 189,
+      "total_trees": 219,
       "is_initial": false,
       "label": "다음날",
       "top3": [
         "market_breadth",
         "price_to_ma120",
         "pct_change"
-      ]
+      ],
+      "last_update": "2026-12-02T04:42:56.383951"
     },
     "T5": {
       "trained_at": "2026-12-01T09:57:23.329734",
       "n_samples": 12322,
       "cv_mae": 5.0168,
-      "recent_mae": 5.0168,
+      "recent_mae": 6.2843,
       "best_iter": 84,
-      "total_trees": 84,
+      "total_trees": 114,
       "is_initial": false,
       "label": "1주 후",
       "top3": [
         "price_to_ma120",
         "bb_width",
         "market_breadth"
-      ]
+      ],
+      "last_update": "2026-12-02T04:42:56.407890"
     },
     "T21": {
       "trained_at": "2026-12-01T09:57:23.705402",
       "n_samples": 10583,
       "cv_mae": 10.0196,
-      "recent_mae": 10.0196,
+      "recent_mae": 11.6197,
       "best_iter": 33,
-      "total_trees": 33,
+      "total_trees": 63,
       "is_initial": false,
       "label": "1개월 후",
       "top3": [
         "price_to_ma120",
         "bb_width",
         "macd_hist"
-      ]
+      ],
+      "last_update": "2026-12-02T04:42:56.427713"
     },
     "T63": {
       "trained_at": "2026-12-01T09:57:24.059285",
       "n_samples": 6335,
       "cv_mae": 13.606,
-      "recent_mae": 13.606,
+      "recent_mae": 10.7433,
       "best_iter": 46,
-      "total_trees": 46,
+      "total_trees": 76,
       "is_initial": false,
       "label": "3개월 후",
       "top3": [
         "p1_p2_ratio",
         "p2",
         "price_to_ma120"
-      ]
+      ],
+      "last_update": "2026-12-02T04:42:56.447517"
     }
   },
   "last_full": {
