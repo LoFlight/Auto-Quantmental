@@ -129,16 +129,17 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "horizons": {
     "T1": {
       "trained_at": "2026-12-01T09:57:22.743107",
       "n_samples": 12758,
       "cv_mae": 2.1949,
-      "recent_mae": 2.2839,
+      "recent_mae": 2.5692,
       "best_iter": 189,
-      "total_trees": 249,
+      "total_trees": 279,
       "is_initial": false,
       "label": "다음날",
       "top3": [
@@ -146,31 +147,30 @@
         "price_to_ma120",
         "pct_change"
       ],
-      "last_update": "2026-12-02T16:48:34.515946"
+      "last_update": "2026-12-03T21:02:03.361999"
     },
     "T5": {
-      "trained_at": "2026-12-01T09:57:23.329734",
-      "n_samples": 12322,
-      "cv_mae": 5.0168,
-      "recent_mae": 7.3815,
-      "best_iter": 84,
-      "total_trees": 144,
+      "trained_at": "2026-12-03T21:02:03.872232",
+      "n_samples": 12625,
+      "cv_mae": 5.0326,
+      "recent_mae": 5.0326,
+      "best_iter": 57,
+      "total_trees": 57,
       "is_initial": false,
       "label": "1주 후",
       "top3": [
         "price_to_ma120",
-        "bb_width",
-        "market_breadth"
-      ],
-      "last_update": "2026-12-02T16:48:34.536852"
+        "market_breadth",
+        "bb_width"
+      ]
     },
     "T21": {
       "trained_at": "2026-12-01T09:57:23.705402",
       "n_samples": 10583,
       "cv_mae": 10.0196,
-      "recent_mae": 11.5319,
+      "recent_mae": 11.2241,
       "best_iter": 33,
-      "total_trees": 93,
+      "total_trees": 123,
       "is_initial": false,
       "label": "1개월 후",
       "top3": [
@@ -178,15 +178,15 @@
         "bb_width",
         "macd_hist"
       ],
-      "last_update": "2026-12-02T16:48:34.554524"
+      "last_update": "2026-12-03T21:02:03.917036"
     },
     "T63": {
       "trained_at": "2026-12-01T09:57:24.059285",
       "n_samples": 6335,
       "cv_mae": 13.606,
-      "recent_mae": 10.6797,
+      "recent_mae": 10.7215,
       "best_iter": 46,
-      "total_trees": 106,
+      "total_trees": 136,
       "is_initial": false,
       "label": "3개월 후",
       "top3": [
@@ -194,13 +194,13 @@
         "p2",
         "price_to_ma120"
       ],
-      "last_update": "2026-12-02T16:48:34.571854"
+      "last_update": "2026-12-03T21:02:03.935715"
     }
   },
   "last_full": {
     "T1,T5,T21,T63,T126,T252": "2026-12-01T09:57:24.075768",
     "T1": "2026-11-24T04:07:36.485801",
-    "T5": "2026-11-24T04:07:37.105156",
+    "T5": "2026-12-03T21:02:03.888651",
     "T21": "2026-08-31T23:24:43.189759"
   }
 }
