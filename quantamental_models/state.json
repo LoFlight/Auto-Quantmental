@@ -131,16 +131,17 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "horizons": {
     "T1": {
       "trained_at": "2026-12-04T10:40:38.243681",
       "n_samples": 13061,
       "cv_mae": 2.2032,
-      "recent_mae": 2.6817,
+      "recent_mae": 2.6302,
       "best_iter": 136,
-      "total_trees": 166,
+      "total_trees": 196,
       "is_initial": false,
       "label": "다음날",
       "top3": [
@@ -148,15 +149,15 @@
         "price_to_ma120",
         "pct_change"
       ],
-      "last_update": "2026-12-05T02:56:01.731064"
+      "last_update": "2026-12-08T04:12:37.325174"
     },
     "T5": {
       "trained_at": "2026-12-04T10:40:38.822654",
       "n_samples": 12625,
       "cv_mae": 5.0351,
-      "recent_mae": 5.7643,
+      "recent_mae": 4.835,
       "best_iter": 57,
-      "total_trees": 87,
+      "total_trees": 117,
       "is_initial": false,
       "label": "1주 후",
       "top3": [
@@ -164,15 +165,15 @@
         "market_breadth",
         "bb_width"
       ],
-      "last_update": "2026-12-05T02:56:01.754082"
+      "last_update": "2026-12-08T04:12:37.346009"
     },
     "T21": {
       "trained_at": "2026-12-04T10:40:39.243170",
       "n_samples": 10886,
       "cv_mae": 10.0094,
-      "recent_mae": 11.8959,
+      "recent_mae": 11.9157,
       "best_iter": 25,
-      "total_trees": 55,
+      "total_trees": 85,
       "is_initial": false,
       "label": "1개월 후",
       "top3": [
@@ -180,15 +181,15 @@
         "macd_hist",
         "p1_p2_ratio"
       ],
-      "last_update": "2026-12-05T02:56:01.773927"
+      "last_update": "2026-12-08T04:12:37.364261"
     },
     "T63": {
       "trained_at": "2026-12-04T10:40:39.661436",
       "n_samples": 6629,
       "cv_mae": 13.6874,
-      "recent_mae": 11.0969,
+      "recent_mae": 11.7374,
       "best_iter": 38,
-      "total_trees": 68,
+      "total_trees": 98,
       "is_initial": false,
       "label": "3개월 후",
       "top3": [
@@ -196,7 +197,7 @@
         "price_to_ma120",
         "p2"
       ],
-      "last_update": "2026-12-05T02:56:01.793699"
+      "last_update": "2026-12-08T04:12:37.382405"
     }
   },
   "last_full": {
