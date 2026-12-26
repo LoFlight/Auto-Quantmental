@@ -149,88 +149,83 @@
   ],
   "horizons": {
     "T1": {
-      "trained_at": "2026-12-19T00:28:52.655315",
-      "n_samples": 14172,
-      "cv_mae": 2.2079,
-      "recent_mae": 2.1373,
-      "best_iter": 264,
-      "total_trees": 324,
+      "trained_at": "2026-12-26T01:09:13.736196",
+      "n_samples": 14571,
+      "cv_mae": 2.1886,
+      "recent_mae": 2.1886,
+      "best_iter": 241,
+      "total_trees": 241,
       "is_initial": false,
       "label": "다음날",
       "top3": [
         "market_breadth",
         "price_to_ma120",
         "pct_change"
-      ],
-      "last_update": "2026-12-25T01:19:43.934456"
+      ]
     },
     "T5": {
-      "trained_at": "2026-12-22T02:41:49.716988",
-      "n_samples": 13832,
-      "cv_mae": 5.0437,
-      "recent_mae": 5.4277,
-      "best_iter": 85,
-      "total_trees": 145,
+      "trained_at": "2026-12-26T01:09:14.476560",
+      "n_samples": 14120,
+      "cv_mae": 5.0412,
+      "recent_mae": 5.0412,
+      "best_iter": 84,
+      "total_trees": 84,
       "is_initial": false,
       "label": "1주 후",
       "top3": [
         "price_to_ma120",
         "bb_width",
         "market_breadth"
-      ],
-      "last_update": "2026-12-25T01:19:43.961136"
+      ]
     },
     "T21": {
-      "trained_at": "2026-12-24T01:27:14.282284",
-      "n_samples": 12285,
-      "cv_mae": 9.8942,
-      "recent_mae": 10.1834,
-      "best_iter": 33,
-      "total_trees": 63,
+      "trained_at": "2026-12-26T01:09:15.046527",
+      "n_samples": 12381,
+      "cv_mae": 9.8848,
+      "recent_mae": 9.8848,
+      "best_iter": 47,
+      "total_trees": 47,
       "is_initial": false,
       "label": "1개월 후",
       "top3": [
-        "macd_hist",
         "price_to_ma120",
-        "p1_p2_ratio"
-      ],
-      "last_update": "2026-12-25T01:19:43.980997"
+        "bb_width",
+        "macd_hist"
+      ]
     },
     "T63": {
-      "trained_at": "2026-12-16T09:31:42.941237",
-      "n_samples": 7413,
-      "cv_mae": 13.8065,
-      "recent_mae": 12.2239,
-      "best_iter": 49,
-      "total_trees": 259,
+      "trained_at": "2026-12-26T01:09:15.557726",
+      "n_samples": 8079,
+      "cv_mae": 13.7391,
+      "recent_mae": 13.7391,
+      "best_iter": 58,
+      "total_trees": 58,
       "is_initial": false,
       "label": "3개월 후",
       "top3": [
         "p1_p2_ratio",
-        "p2",
-        "price_to_ma120"
-      ],
-      "last_update": "2026-12-25T01:19:44.006109"
+        "price_to_ma120",
+        "p2"
+      ]
     },
     "T126": {
-      "trained_at": "2026-12-16T09:31:43.173950",
-      "n_samples": 1208,
-      "cv_mae": 16.9544,
-      "recent_mae": 10.7229,
-      "best_iter": 76,
-      "total_trees": 286,
+      "trained_at": "2026-12-26T01:09:15.853935",
+      "n_samples": 1843,
+      "cv_mae": 17.4304,
+      "recent_mae": 17.4304,
+      "best_iter": 57,
+      "total_trees": 57,
       "is_initial": false,
       "label": "6개월 후",
       "top3": [
-        "p1_p2_ratio",
         "price_to_ma120",
-        "p2"
-      ],
-      "last_update": "2026-12-25T01:19:44.030217"
+        "p1_p2_ratio",
+        "p1"
+      ]
     }
   },
   "last_full": {
-    "T1,T5,T21,T63,T126,T252": "2026-12-16T09:31:43.191413",
+    "T1,T5,T21,T63,T126,T252": "2026-12-26T01:09:15.875713",
     "T1": "2026-12-19T00:28:52.669093",
     "T5": "2026-12-22T02:41:49.731646",
     "T21": "2026-12-24T01:27:14.301253"
